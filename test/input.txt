@@ -1,0 +1,8 @@
+This is a test file for Huffman compression.
+It contains some text to test the compression algorithm.
+Huffman coding is a lossless data compression algorithm.
+Let's see if it works correctly!
+Chinese characters: 测试中文压缩。
+Numbers: 1234567890.
+Special chars: !@#$%^&*()_+.
+End of test.
